@@ -1,0 +1,16 @@
+# Secrets - never commit real credentials
+.env
+
+# Generated output
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
